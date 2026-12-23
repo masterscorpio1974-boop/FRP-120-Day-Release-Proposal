@@ -102,3 +102,24 @@ AI Safety Advocate & Independent Researcher,
 Self-Taught Researcher & Open Source Contributor,  
 And Every Day Learner,  
 San Luis Potosí, Mexico
+Google closed my FRP proposal as "Obsolete" because I raised it as an Android user, not a developer.
+
+Issue 599720357: https://issuetracker.google.com/issues/599720357
+
+Why does Google not listen to its users?
+
+I resubmitted it as a developer: Issue 600036586
+https://issuetracker.google.com/issues/600036586
+
+Let's hope this time they actually take us into account.
+
+— MASTER S
+Julio Cesar Llanas Rodriguez
+@masterscorpio1974
+Developer
+Creator of RTTC/RTTS — Real-Time Telemetry Channel for the IAs | AI Safety Advocate & Independent Researcher
+Self-Taught Researcher & Open Source Contributor | And Every Day Learner
+San Luis Potosí City, Mexico
+Hugging Face: https://huggingface.co/MasterS1974
+GitHub: https://github.com/masterscorpio1974-boop/Real-Time-Telemetry-Standard
+
